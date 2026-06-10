@@ -7,6 +7,7 @@ A curated list of awesome JSON datasets that don't require authentication.
 
 ## Contents
 * [Bitcoin](#bitcoin)
+* [Blockchain](#blockchain)
 * [Climate](#climate)
 * [Crime](#crime)
 * [Currency](#currency)
@@ -34,6 +35,14 @@ A curated list of awesome JSON datasets that don't require authentication.
 * [Unconfirmed Transactions](https://blockchain.info/unconfirmed-transactions?format=json)
 
 > Pro Tip: Check out [Cryptocurrency Market Capitalizations](https://api.coinmarketcap.com/v1/ticker/) for more cryptocurrency prices.
+
+## Blockchain
+
+* [L1 Finality Times, live p50/p90/p99](https://openchainbench.com/api/stat/l1-finality)
+* [Free Public RPC Latency, 10 EVM chains](https://openchainbench.com/api/stat/rpc-capabilities)
+* [Network Transaction Fees in USD](https://openchainbench.com/api/stat/network-fees)
+
+> Source: [OpenChainBench](https://openchainbench.com), open reproducible crypto infrastructure benchmarks, CC-BY 4.0.
 
 ## Climate
 
